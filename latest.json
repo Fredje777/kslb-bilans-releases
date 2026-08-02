@@ -1,7 +1,7 @@
 {
-  "version": "2026.06.1",
-  "date": "2026-06-13",
-  "sha256": "4a031750410248b8434fc0b53253ba5dbf6cbc1aa284e7cd2c59205893fafc98",
-  "url": "https://github.com/Fredje777/kslb-bilans-releases/raw/main/releases/kslb-bilans-2026.06.1.tar.gz",
-  "notes": "Première version publiée du canal de mise à jour KSLB (bilans, accès mobile, déploiement, mises à jour en un clic)."
+  "version": "2026.08.1",
+  "date": "2026-08-02",
+  "sha256": "1f50b7d813c34d0cace770ffb5ac4ef0c7771fdf78c7a81f961e3137bb0880c3",
+  "url": "https://github.com/Fredje777/kslb-bilans-releases/raw/main/releases/kslb-bilans-2026.08.1.tar.gz",
+  "notes": "Tests standardisés dans les bilans + conclusion thérapeute + Opus 5"
 }
